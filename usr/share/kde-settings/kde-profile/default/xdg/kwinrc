@@ -73,12 +73,12 @@ OutRotationAngle=10
 [TabBox]
 DelayTime=0
 ShowDesktopMode=1
-LayoutName=flipswitch
+LayoutName=flip3d
 
 [TabBoxAlternative]
 DelayTime=0
 ShowDesktopMode=1
-LayoutName=flipswitch
+LayoutName=flip3d
 
 [Effect-shakecursor]
 Magnification=7
