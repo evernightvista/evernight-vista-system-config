@@ -13,6 +13,8 @@ toolBarFont=MiSans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,11
 XftAntialias=true
 XftHintStyle=hintslight
 XftSubPixel=rgb
+TerminalApplication=kwi
+TerminalService=org.kde.kwi.desktop
 
 [WM]
 activeFont=MiSans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
