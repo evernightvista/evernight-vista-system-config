@@ -22,6 +22,7 @@ OnPoorIconContrastInactive=TitleBarBackground
 
 [Global]
 LookAndFeelSet=evernight-vista
+MigratedPre674=true
 
 [Style]
 MenuOpacity=90
@@ -44,16 +45,18 @@ TitleSidePadding=7
 [Windeco]
 BoldButtonIcons=BoldIconsActiveHiDpi
 BoldTitle=false
-ButtonIconStyle=Fluent
+ButtonIconStyle=SystemIconTheme
 ButtonShape=IntegratedRoundedRectangleGrouped
 ColorizeWindowOutlineWithButton=false
 DrawBackgroundGradient=false
 MatchTitleBarToApplicationColor=true
-SystemIconSize=SystemIcon16
+SystemIconSize=SystemIcon20
+TitleBarSeparatorThickness=0.5
 UseTitleBarColorForAllBorders=false
 WindowCornerRadius=15
 
 [WindowOutlineStyle]
+ColorizeWindowOutlineWithButton=false
 LockThinWindowOutlineStyleActiveInactive=true
 WindowOutlineStyleActive=None
 WindowOutlineStyleInactive=None

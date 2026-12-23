@@ -86,7 +86,7 @@ Magnification=7
 [org.kde.kdecoration2]
 BorderSize=None
 BorderSizeAuto=false
-ButtonsOnLeft=MS
+ButtonsOnLeft=MSE
 ButtonsOnRight=HIAX
 library=org.kde.klassy
 theme=Klassy
